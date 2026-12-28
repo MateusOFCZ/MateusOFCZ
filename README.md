@@ -23,10 +23,3 @@
   <img alt="NPM" src="https://img.shields.io/badge/NPM-323330?style=for-the-badge&logo=npm&logoColor=67D37E">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-323330?style=for-the-badge&logo=docker&logoColor=67D37E">
 </div>
-  
-  ##
- 
-<div align="center">
-  <a href="https://www.linkedin.com/in/mateusofcz/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-323330?style=for-the-badge&logo=linkedin&logoColor=67D37E" target="_blank"></a>
-  <a href="mailto:mateusdacruz357@hotmail.com" target="_blank"><img src="https://img.shields.io/badge/EMail-323330?style=for-the-badge&logo=gmail&logoColor=67D37E" target="_blank"></a>
-</div>
